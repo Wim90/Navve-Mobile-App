@@ -146,5 +146,5 @@ If you have questions about how Navve handles your data, email us at **admin@wim
 
 ---
 
-*Navve is developed by WimsightLabs*  
+*Navve is developed by Christophe Wilhelm*  
 *Contact: admin@wimsightlabs.com*
