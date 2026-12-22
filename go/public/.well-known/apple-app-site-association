@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "686TQ83J5S.com.wimsightlabs.snapaddress",
+          "ZYQ5LFZBUC.com.wimsightlabs.snapaddress"
+        ],
+        "components": [
+          { "/": "/s/*", "comment": "Navve share links" }
+        ]
+      }
+    ]
+  }
+}
