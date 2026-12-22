@@ -17,5 +17,5 @@
 - [Trip planner](https://navveapp.com/trip-planner): from saved places to a day-by-day plan
 - [About](https://navveapp.com/about): who makes it and why it works this way
 - [Support](https://navveapp.com/support): detailed answers
-- [Privacy policy](https://navveapp.com/privacy)
+- [App privacy policy](https://navveapp.com/privacy)
 - [App Store](https://apps.apple.com/us/app/navve-save-places-trips/id6751201968)
