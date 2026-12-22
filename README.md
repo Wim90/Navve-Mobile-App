@@ -66,4 +66,4 @@ The hero CTA uses Apple’s official badge artwork in `apple-badges/` (US and FR
 
 ## Contact
 
-Support: [admin@wimsightlabs.com](mailto:admin@wimsightlabs.com)
+Support: [support@navveapp.com](mailto:support@navveapp.com)

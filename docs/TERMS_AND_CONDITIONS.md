@@ -2,7 +2,7 @@
 
 **Last Updated: December 22, 2026**
 
-Welcome to Navve! These terms are designed to be clear and fair. By using Navve, you agree to these terms. If you have questions, contact us at admin@wimsightlabs.com
+Welcome to Navve! These terms are designed to be clear and fair. By using Navve, you agree to these terms. If you have questions, contact us at support@navveapp.com
 
 ---
 
@@ -97,7 +97,7 @@ We may update these terms occasionally. When we do, we'll update the "Last Updat
 
 ## 10. Questions?
 
-If you have questions about these terms, email us at admin@wimsightlabs.com. We're here to help!
+If you have questions about these terms, email us at support@navveapp.com. We're here to help!
 
 ---
 

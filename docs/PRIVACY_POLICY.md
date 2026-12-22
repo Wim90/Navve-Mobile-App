@@ -136,7 +136,7 @@ If we update this privacy policy, we'll change the "Last Updated" date. We'll no
 
 ## 11. Questions About Privacy?
 
-If you have questions about how Navve handles your data, email us at **admin@wimsightlabs.com**. We're happy to explain!
+If you have questions about how Navve handles your data, email us at **support@navveapp.com**. We're happy to explain!
 
 ---
 
@@ -147,4 +147,4 @@ If you have questions about how Navve handles your data, email us at **admin@wim
 ---
 
 *Navve is developed by Christophe Wilhelm*  
-*Contact: admin@wimsightlabs.com*
+*Contact: support@navveapp.com*
