@@ -1,0 +1,21 @@
+# Navve
+
+> Navve is an iPhone app for saving places (restaurants, cafés, shops, hotels, sights), organizing them into collections, seeing them on a map, and planning trips day by day. No account, no ads, no subscription. Made by Christophe Wilhelm.
+
+- Platform: iPhone, iOS 26 or later. No iPad, Mac or Android version.
+- Price: free for up to 10 places and 10 collections with all features. Navve Pro is a one-time $4.99 purchase for unlimited places and up to 100 collections.
+- Ways to save: share from Apple Maps or Google Maps, paste a map link or address, type it in, share a TikTok or Instagram post (needs Apple Intelligence; reads the caption, which must name the place and city), scan a sign or pick a photo (needs iOS 27 and Apple Intelligence).
+- Ask: search your saved places in your own words, typed or spoken (needs iOS 27 and Apple Intelligence).
+- Trips: you assign places to days and times yourself.
+- Privacy: places are stored on the iPhone and, optionally, in the user's own iCloud. Shared items are encrypted before they leave the iPhone and can be opened for 30 days.
+
+## Pages
+
+- [Home](https://navveapp.com/): what Navve does, pricing and common questions
+- [Save places from Instagram and TikTok](https://navveapp.com/save-places-from-instagram-tiktok): steps, limits and alternatives
+- [Restaurants to try](https://navveapp.com/restaurants-to-try): keeping a list of places to eat
+- [Trip planner](https://navveapp.com/trip-planner): from saved places to a day-by-day plan
+- [About](https://navveapp.com/about): who makes it and why it works this way
+- [Support](https://navveapp.com/support): detailed answers
+- [Privacy policy](https://navveapp.com/privacy)
+- [App Store](https://apps.apple.com/us/app/navve-save-places-trips/id6751201968)

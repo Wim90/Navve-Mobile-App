@@ -3,7 +3,8 @@
   "name": "navve-site",
   "compatibility_date": "2026-12-22",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "not_found_handling": "404-page"
   },
   "routes": [
     { "pattern": "navveapp.com", "custom_domain": true },
