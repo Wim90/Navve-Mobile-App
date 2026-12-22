@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-**Last Updated: October 12, 2026**
+**Last Updated: December 22, 2026**
 
 Welcome to Navve! These terms are designed to be clear and fair. By using Navve, you agree to these terms. If you have questions, contact us at admin@wimsightlabs.com
 
@@ -20,7 +20,7 @@ Navve helps you save, organize, and share the places that matter to you. Add pla
 
 Navve offers two plans:
 
-- **Free Plan**: Save up to 8 places with iCloud backup across your devices. All features are unlocked; only the number of saved places is limited.
+- **Free Plan**: Save up to 10 places and 10 collections with iCloud backup across your devices. All features are unlocked; only the number of saved places and collections is limited.
 - **Pro Plan**: One-time purchase—unlimited places with iCloud sync across all your devices. No subscription; pay once and keep Pro forever.
 - **Purchases are managed through Apple's App Store**. Pro is a non-consumable in-app purchase (product ID: OneTimePayment).
 - **Restore Purchase**: If you reinstall the app or switch devices, use "Restore Purchase" in Settings or from the upgrade prompt to restore your Pro status.

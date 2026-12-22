@@ -1,6 +1,6 @@
 # Navve Privacy Policy
 
-**Last Updated: October 12, 2026**
+**Last Updated: December 22, 2026**
 
 Your privacy is important to us. This policy explains how Navve handles your data. The short version: we don't collect, sell, or share your personal information.
 
@@ -26,7 +26,7 @@ Navve is designed with privacy in mind. We don't collect:
 
 **If you use iCloud** (iCloud is on by default; you can disable it in Settings → Apple ID → iCloud → Navve):
 
-- **Free Plan**: Up to 8 places backed up to your iCloud
+- **Free Plan**: Up to 10 places and 10 collections backed up to your iCloud
 - **Pro Plan**: Unlimited places synced via your iCloud (one-time purchase)
 - Navve doesn't run any servers, and we never receive your places
 - If you choose to share a place, a collection, or a trip plan, the encrypted information you share is stored by Apple in iCloud so the person you share with can add it to their own Navve (see Section 3)
