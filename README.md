@@ -1,9 +1,8 @@
 # Navve Web Page
 
-Public-facing GitHub Pages site for the [Navve](https://apps.apple.com) iOS app.
+Public-facing website for the [Navve](https://apps.apple.com) iOS app.
 
-**Live site:** `https://<your-github-username>.github.io/Navve-Web-page/`
-(or your custom domain once CNAME is configured)
+**Live site:** https://navveapp.com
 
 ---
 
@@ -12,13 +11,14 @@ Public-facing GitHub Pages site for the [Navve](https://apps.apple.com) iOS app.
 ```
 .
 ├── index.html                    # Single-page site (hero + privacy + terms)
-├── CNAME                         # Custom domain (fill in to activate)
+├── wrangler.jsonc                # Cloudflare Workers config (site files + domains)
+├── .assetsignore                 # Repo files that must not be published
 ├── docs/
 │   ├── PRIVACY_POLICY.md         # Privacy policy (fetched + rendered at runtime)
 │   └── TERMS_AND_CONDITIONS.md   # Terms & conditions (fetched + rendered at runtime)
 └── .github/
     └── workflows/
-        └── deploy.yml            # GitHub Actions → GitHub Pages deployment
+        └── deploy.yml            # Old GitHub Pages deployment (kept during the move)
 ```
 
 ---
@@ -31,36 +31,13 @@ Public-facing GitHub Pages site for the [Navve](https://apps.apple.com) iOS app.
 
 ## Deployment
 
-### Automatic (GitHub Actions)
+The site is hosted on Cloudflare Workers (static assets, no build step). The repo is connected to the `navve-site` Worker, so every push to `main` runs `npx wrangler deploy`.
 
-Every push to `main` triggers `.github/workflows/deploy.yml`, which:
-1. Checks out the repo
-2. Uploads the entire root as a Pages artifact
-3. Deploys it to GitHub Pages
+- `wrangler.jsonc` attaches `navveapp.com` and `www.navveapp.com`. Cloudflare creates the DNS records and certificates.
+- A Cloudflare Redirect Rule sends `www.navveapp.com` to `navveapp.com`.
+- Everything in the repo root is published except what `.assetsignore` lists. Add any new private or non-site file there.
 
-**One-time setup in GitHub:**
-1. Go to **Settings → Pages**
-2. Under **Source**, select **GitHub Actions**
-3. Push to `main` — the action handles the rest
-
-### Manual fallback
-
-In **Settings → Pages** you can also set Source to **Deploy from a branch → main → / (root)** if you prefer not to use Actions.
-
----
-
-## Custom Domain
-
-1. Add your domain to the `CNAME` file (one line, no `https://`):
-   ```
-   navve.app
-   ```
-2. Add the appropriate DNS records with your registrar:
-   - **Apex domain** (`navve.app`): four `A` records pointing to GitHub's IPs
-   - **Subdomain** (`www.navve.app`): one `CNAME` record → `<username>.github.io`
-3. Enable **Enforce HTTPS** in Settings → Pages once DNS propagates
-
-GitHub's current IP addresses: [docs.github.com/pages/configuring-a-custom-domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)
+Preview locally with `npx wrangler dev`.
 
 ---
 
